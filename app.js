@@ -552,7 +552,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       // Switch to Success Screen
-      switchScreen(successView);
+      window.location.href = 'healthy-dashboard.html';
     }, 700);
   });
 
